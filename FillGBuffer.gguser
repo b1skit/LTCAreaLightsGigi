@@ -1,0 +1,117 @@
+{
+    "version": "2.0",
+    "systemVars": {
+        "camera": {
+            "leftHanded": false,
+            "startingCameraPos": [
+                0.0,
+                0.0,
+                3.0
+            ]
+        },
+        "ProjMtx_textureName": "Tonemapping_Color_SDR"
+    },
+    "snapshot": {
+        "resourceViewNodeIndex": 3,
+        "resourceViewResourceIndex": 14,
+        "cameraPos": [
+            0.0,
+            0.0,
+            3.0
+        ],
+        "importedResources": [
+            {
+                "nodeName": "GroundVertexBuffer",
+                "isATexture": false,
+                "buffer": {
+                    "BLASOpaque": true
+                }
+            },
+            {
+                "nodeName": "Ground_AO",
+                "texture": {
+                    "binaryFormat": "Any"
+                }
+            },
+            {
+                "nodeName": "Ground_Albedo",
+                "texture": {
+                    "binaryFormat": "Any"
+                }
+            },
+            {
+                "nodeName": "Ground_Metallic",
+                "texture": {
+                    "binaryFormat": "Any"
+                }
+            },
+            {
+                "nodeName": "Ground_Normal",
+                "texture": {
+                    "binaryFormat": "Any"
+                }
+            },
+            {
+                "nodeName": "Ground_Roughness",
+                "texture": {
+                    "binaryFormat": "Any"
+                }
+            },
+            {
+                "nodeName": "Light_AO",
+                "texture": {
+                    "binaryFormat": "Any"
+                }
+            },
+            {
+                "nodeName": "Light_Albedo",
+                "texture": {
+                    "binaryFormat": "Any"
+                }
+            },
+            {
+                "nodeName": "Light_Metallic",
+                "texture": {
+                    "binaryFormat": "Any"
+                }
+            },
+            {
+                "nodeName": "Light_Normal",
+                "texture": {
+                    "binaryFormat": "Any"
+                }
+            },
+            {
+                "nodeName": "Light_Roughness",
+                "texture": {
+                    "binaryFormat": "Any"
+                }
+            },
+            {
+                "nodeName": "Light_Vertex_Buffer",
+                "isATexture": false,
+                "buffer": {
+                    "BLASOpaque": true
+                }
+            }
+        ],
+        "savedVariables": [
+            {
+                "name": "DepthClearValue",
+                "value": "0.000000"
+            },
+            {
+                "name": "RenderSize",
+                "value": "512,512"
+            },
+            {
+                "name": "DebugMode",
+                "value": "1"
+            },
+            {
+                "name": "NormalMapping",
+                "value": "true"
+            }
+        ]
+    }
+}

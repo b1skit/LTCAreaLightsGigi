@@ -1,0 +1,10 @@
+{
+    "Title":"Real-Time Polygonal-Light Shading with Linearly Transformed Cosines",
+    "Description": "Implementation based on Heitz et al., 'Real-Time Polygonal-Light Shading with Linearly Transformed Cosines' (SIGGRAPH 2016).",
+    "Author":"Adam Badke",
+    "Tags":"3d,PBR,Light",
+    "Technique": "main.gg",
+    "Website": "https://eheitzresearch.wordpress.com/415-2/",
+    "Screenshot":"Screenshot.png",
+    "GigiVersion":"1.01.5",
+}

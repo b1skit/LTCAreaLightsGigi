@@ -1,0 +1,277 @@
+{
+    "version": "2.0",
+    "systemVars": {
+        "camera": {
+            "leftHanded": false,
+            "reverseZ": false,
+            "startingCameraPos": [
+                1.0096855163574219,
+                0.7904531359672546,
+                2.7312417030334474
+            ],
+            "startingCameraAltitudeAzimuth": [
+                0.27343541383743288,
+                5.925271987915039
+            ]
+        },
+        "ProjMtx_textureName": "Tonemapping_Color_SDR"
+    },
+    "snapshot": {
+        "resourceViewNodeIndex": 18,
+        "resourceViewResourceIndex": 3,
+        "cameraPos": [
+            1.0096855163574219,
+            0.7904531359672546,
+            2.7312417030334474
+        ],
+        "cameraAltitudeAzimuth": [
+            0.23025625944137574,
+            6.035951614379883
+        ],
+        "importedResources": [
+            {
+                "nodeName": "GroundVertexBuffer",
+                "isATexture": false,
+                "buffer": {
+                    "fileName": "quad.obj",
+                    "structIndex": 0,
+                    "BLASOpaque": true,
+                    "GeometryTransform": [
+                        10.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        10.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        10.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        1.0
+                    ]
+                }
+            },
+            {
+                "nodeName": "Ground_AO",
+                "texture": {
+                    "fileName": "Textures\\old_linoleum_flooring_01_ao_1k.png",
+                    "fileIsSRGB": false,
+                    "format": "RGBA8_Unorm",
+                    "binaryFormat": "Any"
+                }
+            },
+            {
+                "nodeName": "Ground_Albedo",
+                "texture": {
+                    "fileName": "Textures\\old_linoleum_flooring_01_diff_1k.png",
+                    "binaryFormat": "Any"
+                }
+            },
+            {
+                "nodeName": "Ground_Metallic",
+                "texture": {
+                    "fileName": "Textures\\Black_4x4.png",
+                    "fileIsSRGB": false,
+                    "format": "RGBA8_Unorm",
+                    "binaryFormat": "Any"
+                }
+            },
+            {
+                "nodeName": "Ground_Normal",
+                "texture": {
+                    "fileName": "Textures\\old_linoleum_flooring_01_nor_gl_1k.png",
+                    "fileIsSRGB": false,
+                    "format": "RGBA8_Unorm",
+                    "binaryFormat": "Any"
+                }
+            },
+            {
+                "nodeName": "Ground_Roughness",
+                "texture": {
+                    "fileName": "Textures\\old_linoleum_flooring_01_rough_1k.png",
+                    "fileIsSRGB": false,
+                    "format": "RGBA8_Unorm",
+                    "binaryFormat": "Any"
+                }
+            },
+            {
+                "nodeName": "LTC_Coefficients",
+                "texture": {
+                    "fileName": "Textures\\ltc_2.dds",
+                    "fileIsSRGB": false,
+                    "format": "RGBA8_Unorm",
+                    "binaryFormat": "Any"
+                }
+            },
+            {
+                "nodeName": "LTC_Matrix",
+                "texture": {
+                    "fileName": "Textures\\ltc_1.dds",
+                    "fileIsSRGB": false,
+                    "format": "RGBA8_Unorm",
+                    "binaryFormat": "Any"
+                }
+            },
+            {
+                "nodeName": "Light_AO",
+                "texture": {
+                    "fileName": "Textures\\White_4x4.png",
+                    "fileIsSRGB": false,
+                    "format": "RGBA8_Unorm",
+                    "binaryFormat": "Any"
+                }
+            },
+            {
+                "nodeName": "Light_Albedo",
+                "texture": {
+                    "fileName": "Textures\\White_4x4.png",
+                    "binaryFormat": "Any"
+                }
+            },
+            {
+                "nodeName": "Light_Metallic",
+                "texture": {
+                    "fileName": "Textures\\Black_4x4.png",
+                    "fileIsSRGB": false,
+                    "format": "RGBA8_Unorm",
+                    "binaryFormat": "Any"
+                }
+            },
+            {
+                "nodeName": "Light_Normal",
+                "texture": {
+                    "fileName": "Textures\\FlatTangentNormal001_4x4.png",
+                    "fileIsSRGB": false,
+                    "format": "RGBA8_Unorm",
+                    "binaryFormat": "Any"
+                }
+            },
+            {
+                "nodeName": "Light_Roughness",
+                "texture": {
+                    "fileName": "Textures\\Black_4x4.png",
+                    "fileIsSRGB": false,
+                    "format": "RGBA8_Unorm",
+                    "binaryFormat": "Any"
+                }
+            },
+            {
+                "nodeName": "Light_Vertex_Buffer",
+                "isATexture": false,
+                "buffer": {
+                    "fileName": "quad.obj",
+                    "structIndex": 0,
+                    "BLASOpaque": true,
+                    "GeometryTransform": [
+                        1.0,
+                        0.0,
+                        0.0,
+                        1.0,
+                        0.0,
+                        1.0,
+                        1.0,
+                        1.0,
+                        0.0,
+                        -1.0,
+                        0.0,
+                        1.0,
+                        0.0,
+                        0.75,
+                        -3.0,
+                        1.0
+                    ]
+                }
+            },
+            {
+                "nodeName": "Light_Vertex_Float_Buffer",
+                "isATexture": false,
+                "buffer": {
+                    "fileName": "quad.obj",
+                    "type": "Float3",
+                    "BLASOpaque": true,
+                    "GeometryTransform": [
+                        1.0,
+                        0.0,
+                        0.0,
+                        1.0,
+                        0.0,
+                        1.0,
+                        1.0,
+                        1.0,
+                        0.0,
+                        -1.0,
+                        0.0,
+                        1.0,
+                        0.0,
+                        0.75,
+                        -3.0,
+                        1.0
+                    ]
+                }
+            }
+        ],
+        "savedVariables": [
+            {
+                "name": "DepthClearValue",
+                "value": "1.000000"
+            },
+            {
+                "name": "RenderSize",
+                "value": "768,768"
+            },
+            {
+                "name": "RayTMin",
+                "value": "0.100000"
+            },
+            {
+                "name": "RayTMax",
+                "value": "1000.000000"
+            },
+            {
+                "name": "RayNormalBias",
+                "value": "0.100000"
+            },
+            {
+                "name": "Tonemapping_ExposureFStops",
+                "value": "-1.000000"
+            },
+            {
+                "name": "Tonemapping_ToneMapper",
+                "value": "3"
+            },
+            {
+                "name": "GBuffer_Fill_DebugMode",
+                "value": "17"
+            },
+            {
+                "name": "GBuffer_Fill_NormalMapping",
+                "value": "true"
+            },
+            {
+                "name": "Skybox_IBL_Enabled",
+                "value": "true"
+            },
+            {
+                "name": "Skybox_IBL_Skybox",
+                "value": "0"
+            },
+            {
+                "name": "LTCAreaLight_AreaLight_DoubleSided",
+                "value": "false"
+            },
+            {
+                "name": "LTCAreaLight_AreaLight_Intensity",
+                "value": "300.000000"
+            },
+            {
+                "name": "LTCAreaLight_AreaLight_Color",
+                "value": "0.900000,0.710000,0.400000"
+            }
+        ]
+    }
+}

@@ -1,0 +1,38 @@
+{
+    "version": "2.0",
+    "snapshot": {
+        "importedResources": [
+            {
+                "nodeName": "Albedo_Roughness",
+                "texture": {
+                    "binaryFormat": "Any"
+                }
+            },
+            {
+                "nodeName": "HDR_Color_Target",
+                "texture": {
+                    "binaryFormat": "Any"
+                }
+            },
+            {
+                "nodeName": "Light_Vertex_Buffer",
+                "isATexture": false,
+                "buffer": {
+                    "BLASOpaque": true
+                }
+            },
+            {
+                "nodeName": "Normal_Metallic_AO",
+                "texture": {
+                    "binaryFormat": "Any"
+                }
+            },
+            {
+                "nodeName": "Scene_Depth",
+                "texture": {
+                    "binaryFormat": "Any"
+                }
+            }
+        ]
+    }
+}
